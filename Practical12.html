@@ -1,0 +1,60 @@
+// Create a student profile webpage demonstrating element, class, ID, attribute, andcombined selectors along with specificity, and inheritance.
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+
+        /* Element selector */
+        p {
+            color: gray;
+        }
+
+        /* Class selector */
+        .profile {
+            background-color: lightyellow;
+            padding: 15px;
+        }
+
+        /* ID selector */
+        #name {
+            color: blue;
+        }
+
+        /* Attribute selector */
+        a[target="_blank"] {
+            color: red;
+        }
+
+        /* Combined selector */
+        .profile p {
+            font-size: 18px;
+        }
+
+        body {
+            font-family: Arial;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <section class="profile">
+
+        <h1 id="name">Student Profile</h1>
+
+        <p>I am a CSE student.</p>
+
+        <p>I am learning HTML and CSS.</p>
+
+        <a href="https://www.google.com" target="_blank">
+            Visit Google
+        </a>
+
+    </section>
+
+</body>
+</html>
