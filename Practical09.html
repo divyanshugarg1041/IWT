@@ -1,0 +1,67 @@
+// Create a college/student portal webpage with a well-organized navigationmenu, clearly structured content sections, buttons, forms, and feedback messages. ApplybasicUI/UX principles to ensure that the interface is intuitive, consistent, and easytonavigate
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Portal</h1>
+        <p>Welcome to our college portal</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Home</h2>
+            <p>Welcome to the student portal.</p>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <button onclick="alert('Course details opened')">
+                View Courses
+            </button>
+        </section>
+
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+
+            <form onsubmit="alert('Feedback submitted'); return false;">
+
+                <label>Enter your name:</label>
+                <input type="text" required>
+                <br><br>
+
+                <label>Enter feedback:</label>
+                <textarea required></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 Student Portal</p>
+    </footer>
+
+</body>
+</html>
