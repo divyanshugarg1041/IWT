@@ -1,0 +1,124 @@
+//  A news portal needs to work across mobile phones, tablets, and desktops. Createaresponsive webpage using viewport units, relative units, breakpoints, andmediaqueries
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Website</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 2%;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            width: 70%;
+        }
+
+        .sidebar {
+            background-color: white;
+            padding: 20px;
+            width: 30%;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        /* For tablets */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .news, .sidebar {
+                width: auto;
+            }
+        }
+
+        /* For mobile phones */
+        @media (max-width: 480px) {
+            header {
+                font-size: 18px;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Your source for latest news</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Education</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Latest News</h2>
+            <h3>Technology is Changing the World</h3>
+            <p>
+                Technology is making our lives easier.
+                New inventions are helping people in education,
+                communication and business.
+            </p>
+        </div>
+
+        <div class="sidebar">
+            <h2>Top Headlines</h2>
+            <p>1. New Technology Updates</p>
+            <p>2. Sports News</p>
+            <p>3. Education News</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
