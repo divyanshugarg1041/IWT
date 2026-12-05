@@ -1,0 +1,77 @@
+// Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: lightgray;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 30px auto;
+            width: 200px;
+            transition: 1s;
+        }
+
+        /* Transform */
+        .box:hover {
+            transform: scale(1.1);
+        }
+
+        /* Button Transition */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            transition: 1s;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        /* Animation */
+        .circle {
+            width: 50px;
+            height: 50px;
+            background-color: red;
+            border-radius: 50%;
+            margin: 30px auto;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-50px);
+            }
+
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Effects</h1>
+
+    <div class="box">
+        <h2>My Card</h2>
+        <p>Welcome to my webpage!</p>
+        <button>Click Me</button>
+    </div>
+
+    <h2>Moving Circle</h2>
+    <div class="circle"></div>
+
+</body>
+</html>
