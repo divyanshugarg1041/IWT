@@ -1,0 +1,83 @@
+// Develop any webpage using CSS pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .box {
+            background-color: white;
+            width: 300px;
+            padding: 20px;
+            margin: 30px auto;
+            border: 2px solid black;
+        }
+
+        /* Pseudo-classes */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        a:visited {
+            color: purple;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        /* Pseudo-elements */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::first-letter {
+            color: red;
+            font-size: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Selectors</h1>
+
+    <div class="box">
+
+        <h2>Welcome Student</h2>
+
+        <p>This is a simple webpage using CSS pseudo-classes and pseudo-elements.</p>
+
+        <a href="https://www.google.com">Visit Google</a>
+
+        <br><br>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>
